@@ -1,13 +1,13 @@
 {
- "version": "0.3.0",
- "archivo": "OneRoomLeft-0.3.0.pck",
- "bytes": 90252,
- "sha256": "9cf774bc67628575af69bd224da740133007522e0775d6ea29c1146e3f33f166",
+ "version": "0.4.0",
+ "archivo": "OneRoomLeft-0.4.0.pck",
+ "bytes": 97100,
+ "sha256": "a9986b9f792025aa830743a548617a42a861be2c6f1e56eb48281020fdc30f76",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Timbre junto a la 204: tócalo cuando esté lista y no esperes",
-  "El marcador dice si la 204 está lista o cuántas cosas fallan",
-  "Menos tiempo entre huéspedes, y cada noche un poco menos",
-  "Arreglado: los objetos ya no se caen fuera del hotel"
+  "Paco, el sonámbulo: tercer huésped, se levanta dormido y se pasea por el hotel",
+  "Cógele del brazo con E y llévale a una cama vacía",
+  "Si choca con una cama o tropieza con algo del suelo, se despierta y sospecha",
+  "La hora de despertar de cada huésped cambia cada noche"
  ]
 }
