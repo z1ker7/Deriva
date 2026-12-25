@@ -1,0 +1,10 @@
+{
+ "version": "0.2.2",
+ "archivo": "OneRoomLeft-0.2.2.pck",
+ "bytes": 87884,
+ "sha256": "7a7c5454990a49bda903c67001b05cfe24a22c1b81b8d6f07196c1ce16d15bb0",
+ "motor": "4.7.2-stable (official)",
+ "novedades": [
+  "Primera versión con actualizaciones desde el menú"
+ ]
+}
