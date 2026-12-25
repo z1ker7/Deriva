@@ -1,11 +1,13 @@
 {
- "version": "0.5",
- "archivo": "Deriva-0.5.pck",
- "bytes": 7987364,
- "sha256": "2fb4cbdfa6289f7a998ccd8e9d89999fcd34787621711cd9ff7be052a46d15ce",
+ "version": "0.5.1",
+ "archivo": "Deriva-0.5.1.pck",
+ "bytes": 8965552,
+ "sha256": "28d136529a9f0e0d8d97a731629d877d62d6563101b39cf0863a751d93ddc5f0",
  "motor": "4.8-stable (official)",
  "novedades": [
-  "La balsa va hacia donde apunta la vela",
-  "Brújula con el viento, tu rumbo y las islas"
+  "Arreglado: al coger un cañón ya no apareces bajo el agua",
+  "Al soltar un cañón del borde ya no caes al mar",
+  "Sonidos nuevos en todas las cinemáticas",
+  "Sin sombras el juego ya no se ve más oscuro"
  ]
 }
