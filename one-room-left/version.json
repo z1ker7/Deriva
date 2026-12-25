@@ -1,10 +1,13 @@
 {
- "version": "0.2.2",
- "archivo": "OneRoomLeft-0.2.2.pck",
- "bytes": 87884,
- "sha256": "7a7c5454990a49bda903c67001b05cfe24a22c1b81b8d6f07196c1ce16d15bb0",
+ "version": "0.3.0",
+ "archivo": "OneRoomLeft-0.3.0.pck",
+ "bytes": 90252,
+ "sha256": "9cf774bc67628575af69bd224da740133007522e0775d6ea29c1146e3f33f166",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Primera versión con actualizaciones desde el menú"
+  "Timbre junto a la 204: tócalo cuando esté lista y no esperes",
+  "El marcador dice si la 204 está lista o cuántas cosas fallan",
+  "Menos tiempo entre huéspedes, y cada noche un poco menos",
+  "Arreglado: los objetos ya no se caen fuera del hotel"
  ]
 }
