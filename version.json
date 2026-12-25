@@ -1,0 +1,11 @@
+{
+ "version": "0.5",
+ "archivo": "Deriva-0.5.pck",
+ "bytes": 7987364,
+ "sha256": "2fb4cbdfa6289f7a998ccd8e9d89999fcd34787621711cd9ff7be052a46d15ce",
+ "motor": "4.8-stable (official)",
+ "novedades": [
+  "La balsa va hacia donde apunta la vela",
+  "Brújula con el viento, tu rumbo y las islas"
+ ]
+}
