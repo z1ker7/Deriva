@@ -1,17 +1,17 @@
 {
- "version": "0.14.1",
- "archivo": "OneRoomLeft-0.14.1.pck",
- "bytes": 9655532,
- "sha256": "2788322ec7022d2a6f392c61ceeec209fb74f5915a8aa540b278b8253a86b47b",
+ "version": "0.14.2",
+ "archivo": "OneRoomLeft-0.14.2.pck",
+ "bytes": 9657724,
+ "sha256": "ef9ebe21b5edd134b8aee247641e695c13a857ab20d477a0801cb07b21b88d58",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Menú de opciones: volumen, ratón, pantalla completa, sombras, idioma y teclas",
-  "El juego, también en inglés: cada jugador ve el suyo",
-  "Escape abre la pausa y deja salir al menú"
+  "La cama que lleváis aparta a las que estorban",
+  "El botones endereza la cama si se atraviesa en una puerta",
+  "El pato, el retrato y las maletas caen de verdad"
  ],
  "news": [
-  "Options menu: volume, mouse, full screen, shadows, language and keys",
-  "The game in English too: each player sees their own language",
-  "Escape opens the pause menu and lets you quit to the main menu"
+  "The bed you carry pushes loose beds out of the way",
+  "The bellboy straightens the bed when it jams in a doorway",
+  "The duck, the portrait and the suitcases really tumble"
  ]
 }
