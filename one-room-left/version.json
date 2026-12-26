@@ -1,13 +1,13 @@
 {
- "version": "0.9.0",
- "archivo": "OneRoomLeft-0.9.0.pck",
- "bytes": 749860,
- "sha256": "4cee1f9b8429101cf0893e9763edc76faae6a7ee98bb06807d5040f7b34f4d95",
+ "version": "0.10.0",
+ "archivo": "OneRoomLeft-0.10.0.pck",
+ "bytes": 774384,
+ "sha256": "3203d9e55453cb75291fa04d7fab2aa41fd268da4b7720eb39bae53de6f11231",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Con tres huéspedes furiosos os cierran el hotel",
-  "Noche perfecta: elegís un truco para la siguiente",
-  "Desde la segunda noche son más exigentes",
-  "Se ven las noches que aguantáis y vuestro récord"
+  "Un huésped sale a por agua, ve algo raro y pregunta",
+  "Se le miente con la Q y lo que llevas en la mano, y hay que montar la escena",
+  "El botones puede entretenerlo mientras tanto (R)",
+  "La antigua excusa de la Q desaparece"
  ]
 }
