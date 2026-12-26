@@ -1,17 +1,17 @@
 {
- "version": "0.15.0",
- "archivo": "OneRoomLeft-0.15.0.pck",
- "bytes": 9660380,
- "sha256": "e2eb6954cadec3ea478ef63ca581c23519be1ed4a0048921230590d1e083f58f",
+ "version": "0.15.1",
+ "archivo": "OneRoomLeft-0.15.1.pck",
+ "bytes": 9736344,
+ "sha256": "96f4a3e56835e479ba8c94cd3c74a921f4006c677e7e9bd551a928473a7d210d",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Desde la segunda noche, con Mayús corréis con la cama. Si no frenáis en las curvas, quien duerme se cae",
-  "Fuentes y don Anselmo se despiertan en el suelo y preguntan: hay una mentira nueva por objeto",
-  "Llevar a alguien entre dos cansa: soltad la cama un momento o se os escurrirá"
+  "Los huéspedes ya no ponen cara de nada: botes de susto, sospecha, ojos como platos al creerse la mentira y humo por las orejas",
+  "Se tapan los oídos cuando hacéis ruido y se esconden tras la colcha si los despertáis",
+  "El personal suda, sonríe de más al mentir y silba para disimular"
  ],
  "news": [
-  "From night two, hold Shift to run with the bed. Don't slow down on turns and the sleeper falls out",
-  "Fuentes and Anselmo wake up on the floor and ask why: there's a new lie for each object",
-  "Carrying someone together is tiring: put the bed down for a moment or it'll slip"
+  "Guests finally show what they feel: jumps, squints, saucer eyes when they buy your lie and steam from the ears",
+  "They cover their ears when you're noisy and hide behind the quilt if you wake them",
+  "Staff sweat, grin too much when lying and whistle to look innocent"
  ]
 }
