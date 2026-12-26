@@ -1,13 +1,14 @@
 {
- "version": "0.10.0",
- "archivo": "OneRoomLeft-0.10.0.pck",
- "bytes": 774384,
- "sha256": "3203d9e55453cb75291fa04d7fab2aa41fd268da4b7720eb39bae53de6f11231",
+ "version": "0.11.0",
+ "archivo": "OneRoomLeft-0.11.0.pck",
+ "bytes": 8049892,
+ "sha256": "3065693e2efd416817c039e40711e656ee1f06d1e8ccc9f40ae13542ad64d0d7",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Un huésped sale a por agua, ve algo raro y pregunta",
-  "Se le miente con la Q y lo que llevas en la mano, y hay que montar la escena",
-  "El botones puede entretenerlo mientras tanto (R)",
-  "La antigua excusa de la Q desaparece"
+  "Aspecto nuevo: los tres huéspedes, el botones, los jugadores y todo el hotel",
+  "Cada huésped se distingue de lejos y tiene su forma de moverse",
+  "Techos, puertas con marco, papel pintado, lámparas y luz cálida de noche",
+  "Textos y menú nuevos, sin nada encima de otra cosa",
+  "Las reglas, los controles y los tiempos no cambian"
  ]
 }
