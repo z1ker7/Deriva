@@ -1,13 +1,13 @@
 {
- "version": "0.4.0",
- "archivo": "OneRoomLeft-0.4.0.pck",
- "bytes": 97100,
- "sha256": "a9986b9f792025aa830743a548617a42a861be2c6f1e56eb48281020fdc30f76",
+ "version": "0.6.0",
+ "archivo": "OneRoomLeft-0.6.0.pck",
+ "bytes": 575996,
+ "sha256": "38d104436d6761e69b9567ff1ad2ef77e6ec8daac35e6a183918e27311aa0959",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Paco, el sonámbulo: tercer huésped, se levanta dormido y se pasea por el hotel",
-  "Cógele del brazo con E y llévale a una cama vacía",
-  "Si choca con una cama o tropieza con algo del suelo, se despierta y sospecha",
-  "La hora de despertar de cada huésped cambia cada noche"
+  "Sonidos: pasos, camas, cosas que caen, ronquidos, timbre, despertador y escándalo",
+  "Se oyen según la distancia, y más apagados detrás de una pared",
+  "El ronquido avisa: se acorta con el sueño ligero y se calla antes de despertar",
+  "Partidas por internet con código. Si vienes de la 0.4.0 o anterior, para esto hay que descargar el juego entero una vez"
  ]
 }
