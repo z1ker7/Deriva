@@ -1,14 +1,12 @@
 {
- "version": "0.12.0",
- "archivo": "OneRoomLeft-0.12.0.pck",
- "bytes": 9071420,
- "sha256": "13803880d2befcdf80ae43a5c022ce622f16d368ee3784771698b88de89cb5c9",
+ "version": "0.12.1",
+ "archivo": "OneRoomLeft-0.12.1.pck",
+ "bytes": 9072252,
+ "sha256": "5d1aae96fa84eb004c691c401fa15d7e191dfc799173d74435f905153590e311",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Noche 3: si un ruido despierta a alguien, se levanta y va a la 204. Llévalo del brazo a una cama vacía",
-  "Noche 4: llega don Anselmo, que ronca, con su cama y su maleta azul",
-  "Noche 5: un perro que lleva a la 204 lo que dejéis en el pasillo y ladra a quien anda despierto",
-  "Las noches 1 y 2 no cambian",
-  "Si os cierran, podéis volver a la noche en la que ibais, sin contar para el récord"
+  "Si el anfitrión se para un momento, los demás ya no lo ven todo a tirones.",
+  "Si se te cierra el juego, puedes volver enseguida con el mismo código.",
+  "Si alguien se va con algo en la mano, se queda donde estaba."
  ]
 }
