@@ -1,14 +1,14 @@
 {
- "version": "0.11.0",
- "archivo": "OneRoomLeft-0.11.0.pck",
- "bytes": 8049892,
- "sha256": "3065693e2efd416817c039e40711e656ee1f06d1e8ccc9f40ae13542ad64d0d7",
+ "version": "0.12.0",
+ "archivo": "OneRoomLeft-0.12.0.pck",
+ "bytes": 9071420,
+ "sha256": "13803880d2befcdf80ae43a5c022ce622f16d368ee3784771698b88de89cb5c9",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Aspecto nuevo: los tres huéspedes, el botones, los jugadores y todo el hotel",
-  "Cada huésped se distingue de lejos y tiene su forma de moverse",
-  "Techos, puertas con marco, papel pintado, lámparas y luz cálida de noche",
-  "Textos y menú nuevos, sin nada encima de otra cosa",
-  "Las reglas, los controles y los tiempos no cambian"
+  "Noche 3: si un ruido despierta a alguien, se levanta y va a la 204. Llévalo del brazo a una cama vacía",
+  "Noche 4: llega don Anselmo, que ronca, con su cama y su maleta azul",
+  "Noche 5: un perro que lleva a la 204 lo que dejéis en el pasillo y ladra a quien anda despierto",
+  "Las noches 1 y 2 no cambian",
+  "Si os cierran, podéis volver a la noche en la que ibais, sin contar para el récord"
  ]
 }
