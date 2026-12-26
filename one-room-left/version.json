@@ -1,17 +1,19 @@
 {
- "version": "0.15.1",
- "archivo": "OneRoomLeft-0.15.1.pck",
- "bytes": 9736344,
- "sha256": "96f4a3e56835e479ba8c94cd3c74a921f4006c677e7e9bd551a928473a7d210d",
+ "version": "0.15.2",
+ "archivo": "OneRoomLeft-0.15.2.pck",
+ "bytes": 9749920,
+ "sha256": "2b94420f81c99ce9c3defaee385d0172970da3f5f1878b2c524021276aa6a64a",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Los huéspedes ya no ponen cara de nada: botes de susto, sospecha, ojos como platos al creerse la mentira y humo por las orejas",
-  "Se tapan los oídos cuando hacéis ruido y se esconden tras la colcha si los despertáis",
-  "El personal suda, sonríe de más al mentir y silba para disimular"
+  "Quien se despierta dice qué lo ha despertado, y al acabar la noche sale un parte con la hora y la causa de cada lío",
+  "La lista de huéspedes señala a quien toca",
+  "F1 oculta los textos",
+  "Registro de partidas en tu ordenador, desde Opciones. No se envía a ningún sitio"
  ],
  "news": [
-  "Guests finally show what they feel: jumps, squints, saucer eyes when they buy your lie and steam from the ears",
-  "They cover their ears when you're noisy and hide behind the quilt if you wake them",
-  "Staff sweat, grin too much when lying and whistle to look innocent"
+  "Guests who wake up say what woke them, and each night ends with a report of what went wrong, when and why",
+  "The guest list points at who's next",
+  "F1 hides the text",
+  "Play log on your computer, from Options. It is never sent anywhere"
  ]
 }
