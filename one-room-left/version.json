@@ -1,19 +1,17 @@
 {
- "version": "0.15.2",
- "archivo": "OneRoomLeft-0.15.2.pck",
- "bytes": 9749920,
- "sha256": "2b94420f81c99ce9c3defaee385d0172970da3f5f1878b2c524021276aa6a64a",
+ "version": "0.16.0",
+ "archivo": "OneRoomLeft-0.16.0.pck",
+ "bytes": 9762208,
+ "sha256": "1c819d0e4860199ab2598fab38681504f6ad48aa5fbff7df9feef047e9e1eef5",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Quien se despierta dice qué lo ha despertado, y al acabar la noche sale un parte con la hora y la causa de cada lío",
-  "La lista de huéspedes señala a quien toca",
-  "F1 oculta los textos",
-  "Registro de partidas en tu ordenador, desde Opciones. No se envía a ningún sitio"
+  "Quien se va contento con una mentira vuelve la noche siguiente creyéndosela: trae su propio lío",
+  "Las reseñas y la lista de huéspedes avisan de quién vuelve y de qué se cree",
+  "Ojo si otro huésped os pide esa noche el mismo objeto"
  ],
  "news": [
-  "Guests who wake up say what woke them, and each night ends with a report of what went wrong, when and why",
-  "The guest list points at who's next",
-  "F1 hides the text",
-  "Play log on your computer, from Options. It is never sent anywhere"
+  "Guests who leave happy with a lie come back the next night still believing it, and bring their own trouble",
+  "The reviews and the guest list tell you who's coming back and what they believe",
+  "Watch out if another guest asks for that same object that night"
  ]
 }
