@@ -1,17 +1,17 @@
 {
- "version": "0.14.2",
- "archivo": "OneRoomLeft-0.14.2.pck",
- "bytes": 9657724,
- "sha256": "ef9ebe21b5edd134b8aee247641e695c13a857ab20d477a0801cb07b21b88d58",
+ "version": "0.15.0",
+ "archivo": "OneRoomLeft-0.15.0.pck",
+ "bytes": 9660380,
+ "sha256": "e2eb6954cadec3ea478ef63ca581c23519be1ed4a0048921230590d1e083f58f",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "La cama que lleváis aparta a las que estorban",
-  "El botones endereza la cama si se atraviesa en una puerta",
-  "El pato, el retrato y las maletas caen de verdad"
+  "Desde la segunda noche, con Mayús corréis con la cama. Si no frenáis en las curvas, quien duerme se cae",
+  "Fuentes y don Anselmo se despiertan en el suelo y preguntan: hay una mentira nueva por objeto",
+  "Llevar a alguien entre dos cansa: soltad la cama un momento o se os escurrirá"
  ],
  "news": [
-  "The bed you carry pushes loose beds out of the way",
-  "The bellboy straightens the bed when it jams in a doorway",
-  "The duck, the portrait and the suitcases really tumble"
+  "From night two, hold Shift to run with the bed. Don't slow down on turns and the sleeper falls out",
+  "Fuentes and Anselmo wake up on the floor and ask why: there's a new lie for each object",
+  "Carrying someone together is tiring: put the bed down for a moment or it'll slip"
  ]
 }
