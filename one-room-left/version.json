@@ -1,13 +1,12 @@
 {
- "version": "0.6.0",
- "archivo": "OneRoomLeft-0.6.0.pck",
- "bytes": 575996,
- "sha256": "38d104436d6761e69b9567ff1ad2ef77e6ec8daac35e6a183918e27311aa0959",
+ "version": "0.6.1",
+ "archivo": "OneRoomLeft-0.6.1.pck",
+ "bytes": 706208,
+ "sha256": "10b6966caed00fdced7b5089121ee09743591d3f35142f435aa99dbe89caf68d",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Sonidos: pasos, camas, cosas que caen, ronquidos, timbre, despertador y escándalo",
-  "Se oyen según la distancia, y más apagados detrás de una pared",
-  "El ronquido avisa: se acorta con el sueño ligero y se calla antes de despertar",
-  "Partidas por internet con código. Si vienes de la 0.4.0 o anterior, para esto hay que descargar el juego entero una vez"
+  "Grabaciones de verdad al coger la cama y al caer el retrato, el cactus y las maletas",
+  "El pato de goma chilla de otra forma",
+  "Cada uno tiene tres versiones, para que no suene siempre igual"
  ]
 }
