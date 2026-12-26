@@ -1,13 +1,17 @@
 {
- "version": "0.14.0",
- "archivo": "OneRoomLeft-0.14.0.pck",
- "bytes": 9241152,
- "sha256": "c64db85785f73190c497af216daef3afc0c08c6732dca8d7c1a24e63bc497ca2",
+ "version": "0.14.1",
+ "archivo": "OneRoomLeft-0.14.1.pck",
+ "bytes": 9655532,
+ "sha256": "2788322ec7022d2a6f392c61ceeec209fb74f5915a8aa540b278b8253a86b47b",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Prueba nueva en el menú: que no se caiga Fuentes",
-  "Con Mayús se corre con la cama, pero en las curvas hay que frenar",
-  "Sostener la cama cansa",
-  "Diez viajes a la lavandería, con el botones"
+  "Menú de opciones: volumen, ratón, pantalla completa, sombras, idioma y teclas",
+  "El juego, también en inglés: cada jugador ve el suyo",
+  "Escape abre la pausa y deja salir al menú"
+ ],
+ "news": [
+  "Options menu: volume, mouse, full screen, shadows, language and keys",
+  "The game in English too: each player sees their own language",
+  "Escape opens the pause menu and lets you quit to the main menu"
  ]
 }
