@@ -1,12 +1,13 @@
 {
- "version": "0.8.0",
- "archivo": "OneRoomLeft-0.8.0.pck",
- "bytes": 739364,
- "sha256": "dbbf17262a5344572818722114fb472cc0da41a35dbd968142d5c6f181cc26e9",
+ "version": "0.9.0",
+ "archivo": "OneRoomLeft-0.9.0.pck",
+ "bytes": 749860,
+ "sha256": "4cee1f9b8429101cf0893e9763edc76faae6a7ee98bb06807d5040f7b34f4d95",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Juega solo: el botones coge el otro extremo de la cama y viene contigo",
-  "Mira algo y pulsa R para mandarle: traer cosas, cortinas, llevar a Paco, esperar o seguirte",
-  "Paco ya no se queda enganchado en las esquinas de las puertas"
+  "Con tres huéspedes furiosos os cierran el hotel",
+  "Noche perfecta: elegís un truco para la siguiente",
+  "Desde la segunda noche son más exigentes",
+  "Se ven las noches que aguantáis y vuestro récord"
  ]
 }
