@@ -1,13 +1,13 @@
 {
- "version": "0.13.1",
- "archivo": "OneRoomLeft-0.13.1.pck",
- "bytes": 9231024,
- "sha256": "b2cbbb2d8866b9d11ea2676669b6dd35c85855be1203cccb37fd93944fc59be6",
+ "version": "0.14.0",
+ "archivo": "OneRoomLeft-0.14.0.pck",
+ "bytes": 9241152,
+ "sha256": "c64db85785f73190c497af216daef3afc0c08c6732dca8d7c1a24e63bc497ca2",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "El pato, el retrato, el cactus y las maletas caen de verdad",
-  "Botan, ruedan y se quedan volcados",
-  "Pararse con la cama ya no suena a golpe",
-  "Chocar con la cama despierta más"
+  "Prueba nueva en el menú: que no se caiga Fuentes",
+  "Con Mayús se corre con la cama, pero en las curvas hay que frenar",
+  "Sostener la cama cansa",
+  "Diez viajes a la lavandería, con el botones"
  ]
 }
