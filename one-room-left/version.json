@@ -1,12 +1,12 @@
 {
- "version": "0.7.0",
- "archivo": "OneRoomLeft-0.7.0.pck",
- "bytes": 714692,
- "sha256": "a8f07cb7dc234093336249f4c61c7be5672a7734d374829486799344321f3a8b",
+ "version": "0.8.0",
+ "archivo": "OneRoomLeft-0.8.0.pck",
+ "bytes": 739364,
+ "sha256": "dbbf17262a5344572818722114fb472cc0da41a35dbd968142d5c6f181cc26e9",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "La partida empieza contando el engaño: habéis vendido la 204 a tres huéspedes",
-  "Avisos cortos en la primera noche, justo cuando toca cada cosa, que se van al cumplirlos",
-  "En la segunda noche ya no salen"
+  "Juega solo: el botones coge el otro extremo de la cama y viene contigo",
+  "Mira algo y pulsa R para mandarle: traer cosas, cortinas, llevar a Paco, esperar o seguirte",
+  "Paco ya no se queda enganchado en las esquinas de las puertas"
  ]
 }
