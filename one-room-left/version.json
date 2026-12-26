@@ -1,13 +1,13 @@
 {
- "version": "0.13.0",
- "archivo": "OneRoomLeft-0.13.0.pck",
- "bytes": 9220048,
- "sha256": "7a37eca4c0f4385e442f5a3665e8088d2366ca96b967215548eb83e0a45d37e4",
+ "version": "0.13.1",
+ "archivo": "OneRoomLeft-0.13.1.pck",
+ "bytes": 9231024,
+ "sha256": "b2cbbb2d8866b9d11ea2676669b6dd35c85855be1203cccb37fd93944fc59be6",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Los huéspedes preguntan cuando os pillan y se creen lo que les contéis.",
-  "Al despertar buscan el objeto con el que les mentisteis: que no falte.",
-  "Ya no hay que montar escenas ni se para el reloj.",
-  "Sonidos nuevos: las 20 grabaciones que elegiste."
+  "El pato, el retrato, el cactus y las maletas caen de verdad",
+  "Botan, ruedan y se quedan volcados",
+  "Pararse con la cama ya no suena a golpe",
+  "Chocar con la cama despierta más"
  ]
 }
