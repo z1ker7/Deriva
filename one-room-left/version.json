@@ -1,17 +1,17 @@
 {
- "version": "0.16.0",
- "archivo": "OneRoomLeft-0.16.0.pck",
- "bytes": 9762208,
- "sha256": "1c819d0e4860199ab2598fab38681504f6ad48aa5fbff7df9feef047e9e1eef5",
+ "version": "0.16.1",
+ "archivo": "OneRoomLeft-0.16.1.pck",
+ "bytes": 9763904,
+ "sha256": "567fb05d4241d5ecb70962a3966598a3a16f4e5075b80898db1f9e06e5ff1e42",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Quien se va contento con una mentira vuelve la noche siguiente creyéndosela: trae su propio lío",
-  "Las reseñas y la lista de huéspedes avisan de quién vuelve y de qué se cree",
-  "Ojo si otro huésped os pide esa noche el mismo objeto"
+  "Límite de FPS según tu pantalla: la gráfica ya no va al máximo. Se cambia en Opciones",
+  "El menú va a 60 FPS como mucho",
+  "La lista de huéspedes ya no cambia de ancho ni parte las frases"
  ],
  "news": [
-  "Guests who leave happy with a lie come back the next night still believing it, and bring their own trouble",
-  "The reviews and the guest list tell you who's coming back and what they believe",
-  "Watch out if another guest asks for that same object that night"
+  "FPS limit that matches your screen, so your GPU no longer runs flat out. Change it in Options",
+  "The menu runs at 60 FPS at most",
+  "The guest list no longer changes width or breaks lines"
  ]
 }
