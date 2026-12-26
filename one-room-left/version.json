@@ -1,12 +1,12 @@
 {
- "version": "0.6.1",
- "archivo": "OneRoomLeft-0.6.1.pck",
- "bytes": 706208,
- "sha256": "10b6966caed00fdced7b5089121ee09743591d3f35142f435aa99dbe89caf68d",
+ "version": "0.7.0",
+ "archivo": "OneRoomLeft-0.7.0.pck",
+ "bytes": 714692,
+ "sha256": "a8f07cb7dc234093336249f4c61c7be5672a7734d374829486799344321f3a8b",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Grabaciones de verdad al coger la cama y al caer el retrato, el cactus y las maletas",
-  "El pato de goma chilla de otra forma",
-  "Cada uno tiene tres versiones, para que no suene siempre igual"
+  "La partida empieza contando el engaño: habéis vendido la 204 a tres huéspedes",
+  "Avisos cortos en la primera noche, justo cuando toca cada cosa, que se van al cumplirlos",
+  "En la segunda noche ya no salen"
  ]
 }
