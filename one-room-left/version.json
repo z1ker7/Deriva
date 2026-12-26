@@ -1,12 +1,13 @@
 {
- "version": "0.12.1",
- "archivo": "OneRoomLeft-0.12.1.pck",
- "bytes": 9072252,
- "sha256": "5d1aae96fa84eb004c691c401fa15d7e191dfc799173d74435f905153590e311",
+ "version": "0.13.0",
+ "archivo": "OneRoomLeft-0.13.0.pck",
+ "bytes": 9220048,
+ "sha256": "7a37eca4c0f4385e442f5a3665e8088d2366ca96b967215548eb83e0a45d37e4",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Si el anfitrión se para un momento, los demás ya no lo ven todo a tirones.",
-  "Si se te cierra el juego, puedes volver enseguida con el mismo código.",
-  "Si alguien se va con algo en la mano, se queda donde estaba."
+  "Los huéspedes preguntan cuando os pillan y se creen lo que les contéis.",
+  "Al despertar buscan el objeto con el que les mentisteis: que no falte.",
+  "Ya no hay que montar escenas ni se para el reloj.",
+  "Sonidos nuevos: las 20 grabaciones que elegiste."
  ]
 }
