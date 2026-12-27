@@ -1,17 +1,17 @@
 {
- "version": "0.16.1",
- "archivo": "OneRoomLeft-0.16.1.pck",
- "bytes": 9763904,
- "sha256": "567fb05d4241d5ecb70962a3966598a3a16f4e5075b80898db1f9e06e5ff1e42",
+ "version": "0.17.0",
+ "archivo": "OneRoomLeft-0.17.0.pck",
+ "bytes": 9774164,
+ "sha256": "b19b0a2af32235d9396017041cf551b408b0a146a3388368f623c379c8cedbf9",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Límite de FPS según tu pantalla: la gráfica ya no va al máximo. Se cambia en Opciones",
-  "El menú va a 60 FPS como mucho",
-  "La lista de huéspedes ya no cambia de ancho ni parte las frases"
+  "Desde la noche 3, quien se va contento pide repetir: véndele la 204 otra vez y vuelve esa misma noche",
+  "Si repite contento, una queja menos o un truco; si se va harto, una queja más",
+  "Menos esperas: mientras un huésped se marcha, ya puedes preparar lo del siguiente"
  ],
  "news": [
-  "FPS limit that matches your screen, so your GPU no longer runs flat out. Change it in Options",
-  "The menu runs at 60 FPS at most",
-  "The guest list no longer changes width or breaks lines"
+  "From night 3, happy guests ask to stay again: sell them 204 once more and they're back the same night",
+  "Happy the second time: one complaint fewer or a trick. Fed up: one more complaint",
+  "Less waiting: while one guest is leaving, you can already get ready for the next"
  ]
 }
