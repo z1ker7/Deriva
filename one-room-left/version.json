@@ -1,15 +1,17 @@
 {
- "version": "0.18.2",
- "archivo": "OneRoomLeft-0.18.2.pck",
- "bytes": 10539164,
- "sha256": "4405155dd6825d4c2765b536ea7a41cf17e5cb7ac44ab5e55d65c09ca0989a8e",
+ "version": "0.19.0",
+ "archivo": "OneRoomLeft-0.19.0.pck",
+ "bytes": 10546124,
+ "sha256": "c21fee8c7ed2e4b3d4f8dff87d7a8c6740e78e9b1550a460b76b5d961ba9019e",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Arreglado: el parte de incidencias ya no se queda en pantalla al empezar la noche siguiente",
-  "Las quejas ya no pasan de tres al cerrar el hotel"
+  "Desde la noche 1, quien duerme resbala mientras le lleváis: sube ese lado de la cama con el clic izquierdo o el derecho",
+  "Se ve cuánta fuerza os queda: se gasta al llevar a alguien, y más al correr o enderezar",
+  "Cada noche resbalan un poco más deprisa"
  ],
  "news": [
-  "Fixed: the incident report no longer stays on screen when the next night starts",
-  "Complaints no longer go past three while the hotel closes"
+  "From night 1, sleepers slide while you carry them: lift that side of the bed with left or right click",
+  "You can see how much strength you have left: carrying someone drains it, and running or levelling drains it faster",
+  "Every night they slide a little faster"
  ]
 }
