@@ -1,13 +1,17 @@
 {
- "version": "0.17.2",
- "archivo": "OneRoomLeft-0.17.2.pck",
- "bytes": 9776036,
- "sha256": "df34cc2c75fd29e65686520630411399025e9edd3b224545c51da2bf963f2ec8",
+ "version": "0.18.0",
+ "archivo": "OneRoomLeft-0.18.0.pck",
+ "bytes": 10538380,
+ "sha256": "d21004073f469903c03216c2b2f3280d35c291a26e2cfcd8ccb1e1d04579de50",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Dos huéspedes que se creen lo del cactus ya no se escandalizan al verse: están los dos en terapia"
+  "Noches de tormenta: mientras truena, nadie oye nada. Esperad al trueno para correr",
+  "Noches de apagón: los huéspedes solo ven lo que tienen cerca, y no se sabe a qué segundo despiertan",
+  "Llegan desde la noche 6, o desde la 3 si ya habíais llegado a la 5. Se avisa la noche anterior"
  ],
  "news": [
-  "Two guests who both believe in the cactus no longer make a scene when they meet: they're both in therapy"
+  "Stormy nights: while it thunders, nobody hears a thing. Wait for it, then run",
+  "Blackout nights: guests only see what's close, and you can't tell exactly when they'll wake up",
+  "They start on night 6, or on night 3 if you've already reached night 5. You're warned the night before"
  ]
 }
