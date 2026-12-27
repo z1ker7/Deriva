@@ -1,17 +1,17 @@
 {
- "version": "0.17.0",
- "archivo": "OneRoomLeft-0.17.0.pck",
- "bytes": 9774164,
- "sha256": "b19b0a2af32235d9396017041cf551b408b0a146a3388368f623c379c8cedbf9",
+ "version": "0.17.1",
+ "archivo": "OneRoomLeft-0.17.1.pck",
+ "bytes": 9775636,
+ "sha256": "79d3857443b8f77efd945e595ac6ac13d2e929a7e8d45a340b13addf279417c7",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Desde la noche 3, quien se va contento pide repetir: véndele la 204 otra vez y vuelve esa misma noche",
-  "Si repite contento, una queja menos o un truco; si se va harto, una queja más",
-  "Menos esperas: mientras un huésped se marcha, ya puedes preparar lo del siguiente"
+  "Cada noche se abre con una sola frase: lo demás se explica la primera vez que pasa",
+  "Avisos nuevos al correr con la cama y al quedaros sin fuerza",
+  "El parte dice también qué quería el huésped"
  ],
  "news": [
-  "From night 3, happy guests ask to stay again: sell them 204 once more and they're back the same night",
-  "Happy the second time: one complaint fewer or a trick. Fed up: one more complaint",
-  "Less waiting: while one guest is leaving, you can already get ready for the next"
+  "Each night opens with a single line: everything else is explained the first time it happens",
+  "New hints when you run with the bed and when you run out of strength",
+  "The incident report also says what the guest wanted"
  ]
 }
