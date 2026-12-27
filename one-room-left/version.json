@@ -1,17 +1,15 @@
 {
- "version": "0.18.1",
- "archivo": "OneRoomLeft-0.18.1.pck",
- "bytes": 10539068,
- "sha256": "39c3a71e733443a90948b218240a6f0e146beb1157f4380b9fe8a12018c39bcf",
+ "version": "0.18.2",
+ "archivo": "OneRoomLeft-0.18.2.pck",
+ "bytes": 10539164,
+ "sha256": "4405155dd6825d4c2765b536ea7a41cf17e5cb7ac44ab5e55d65c09ca0989a8e",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "En red, quien se une a una partida también corre bien con la cama, sin tirones",
-  "Los invitados ven si alguien se lleva el cactus, el pato o el retrato de un huésped",
-  "Arreglados avisos equivocados al vender otra vez la 204, en el apagón y al reabrir el hotel"
+  "Arreglado: el parte de incidencias ya no se queda en pantalla al empezar la noche siguiente",
+  "Las quejas ya no pasan de tres al cerrar el hotel"
  ],
  "news": [
-  "Online, players who join a game can now run with the bed without stutter",
-  "Players who join now see when someone takes a guest's cactus, duck or portrait",
-  "Fixed wrong hints when reselling room 204, during blackouts and when reopening the hotel"
+  "Fixed: the incident report no longer stays on screen when the next night starts",
+  "Complaints no longer go past three while the hotel closes"
  ]
 }
