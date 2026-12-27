@@ -1,17 +1,13 @@
 {
- "version": "0.17.1",
- "archivo": "OneRoomLeft-0.17.1.pck",
- "bytes": 9775636,
- "sha256": "79d3857443b8f77efd945e595ac6ac13d2e929a7e8d45a340b13addf279417c7",
+ "version": "0.17.2",
+ "archivo": "OneRoomLeft-0.17.2.pck",
+ "bytes": 9776036,
+ "sha256": "df34cc2c75fd29e65686520630411399025e9edd3b224545c51da2bf963f2ec8",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Cada noche se abre con una sola frase: lo demás se explica la primera vez que pasa",
-  "Avisos nuevos al correr con la cama y al quedaros sin fuerza",
-  "El parte dice también qué quería el huésped"
+  "Dos huéspedes que se creen lo del cactus ya no se escandalizan al verse: están los dos en terapia"
  ],
  "news": [
-  "Each night opens with a single line: everything else is explained the first time it happens",
-  "New hints when you run with the bed and when you run out of strength",
-  "The incident report also says what the guest wanted"
+  "Two guests who both believe in the cactus no longer make a scene when they meet: they're both in therapy"
  ]
 }
