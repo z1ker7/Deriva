@@ -1,17 +1,17 @@
 {
- "version": "0.18.0",
- "archivo": "OneRoomLeft-0.18.0.pck",
- "bytes": 10538380,
- "sha256": "d21004073f469903c03216c2b2f3280d35c291a26e2cfcd8ccb1e1d04579de50",
+ "version": "0.18.1",
+ "archivo": "OneRoomLeft-0.18.1.pck",
+ "bytes": 10539068,
+ "sha256": "39c3a71e733443a90948b218240a6f0e146beb1157f4380b9fe8a12018c39bcf",
  "motor": "4.7.2-stable (official)",
  "novedades": [
-  "Noches de tormenta: mientras truena, nadie oye nada. Esperad al trueno para correr",
-  "Noches de apagón: los huéspedes solo ven lo que tienen cerca, y no se sabe a qué segundo despiertan",
-  "Llegan desde la noche 6, o desde la 3 si ya habíais llegado a la 5. Se avisa la noche anterior"
+  "En red, quien se une a una partida también corre bien con la cama, sin tirones",
+  "Los invitados ven si alguien se lleva el cactus, el pato o el retrato de un huésped",
+  "Arreglados avisos equivocados al vender otra vez la 204, en el apagón y al reabrir el hotel"
  ],
  "news": [
-  "Stormy nights: while it thunders, nobody hears a thing. Wait for it, then run",
-  "Blackout nights: guests only see what's close, and you can't tell exactly when they'll wake up",
-  "They start on night 6, or on night 3 if you've already reached night 5. You're warned the night before"
+  "Online, players who join a game can now run with the bed without stutter",
+  "Players who join now see when someone takes a guest's cactus, duck or portrait",
+  "Fixed wrong hints when reselling room 204, during blackouts and when reopening the hotel"
  ]
 }
